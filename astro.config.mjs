@@ -4,7 +4,7 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 // Surfaced as import.meta.env.BUILD_DATE inside components.
-const BUILD_DATE = "2026.12.17";
+const BUILD_DATE = "2026.12.01";
 
 // https://astro.build/config
 export default defineConfig({

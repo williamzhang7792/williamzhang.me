@@ -25,7 +25,7 @@ export type About = {
 
 export const about: About = {
   name: "William Zhang",
-  location: "Waterloo, ON",
+  location: "San Francisco, CA",
   positioning:
     "Stats and computing at Waterloo. Seven CAS exams in, on track for FCAS. Spend my time thinking about where actuarial work meets modern technology — especially in cyber and AI risk.",
   bio: [
