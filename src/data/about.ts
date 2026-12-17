@@ -32,7 +32,7 @@ export const about: About = {
     {
       icon: "Briefcase",
       parts: [
-        "Member of Technical Staff at ",
+        "Co-Founder · ",
         { label: "Fundamental", href: "https://fundamentalrisk.com/" },
       ],
     },
@@ -78,14 +78,6 @@ export const about: About = {
       parts: [
         "Actuarial Analyst · ",
         { label: "Pacific Life Re", href: "https://www.pacificlifere.com/" },
-      ],
-    },
-    {
-      icon: "Trophy",
-      parts: [
-        "Directed ",
-        { label: "ASNA", href: "https://anea-asna.ca/home/" },
-        "'s case competition (scaled from 37 to 102 teams)",
       ],
     },
     {
