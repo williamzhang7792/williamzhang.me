@@ -39,7 +39,7 @@ export const about: About = {
     {
       icon: "uwaterloo",
       parts: [
-        "Math · ",
+        "BMath · ",
         { label: "UWaterloo", href: "https://uwaterloo.ca/" },
       ],
     },
