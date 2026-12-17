@@ -30,10 +30,10 @@ export const about: About = {
     "Stats and computing at Waterloo. Seven CAS exams in, on track for FCAS. Spend my time thinking about where actuarial work meets modern technology — especially in cyber and AI risk.",
   bio: [
     {
-      icon: "corgi",
+      icon: "Briefcase",
       parts: [
-        "Quantitative Researcher · ",
-        { label: "Corgi", href: "https://corgi.insure/" },
+        "Member of Technical Staff at ",
+        { label: "Fundamental", href: "https://fundamentalrisk.com/" },
       ],
     },
     {
@@ -48,6 +48,13 @@ export const about: About = {
     {
       icon: "GraduationCap",
       parts: ["Passed seven actuarial exams in a year"],
+    },
+    {
+      icon: "corgi",
+      parts: [
+        "Quantitative Researcher · ",
+        { label: "Corgi", href: "https://corgi.insure/" },
+      ],
     },
     {
       icon: "Code",
